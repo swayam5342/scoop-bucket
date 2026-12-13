@@ -1,0 +1,22 @@
+{
+    "version": "0.3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/swayam5342/plugit/releases/download/v0.3.0/plugit_0.3.0_windows_amd64.zip",
+            "bin": [
+                "plugit.exe"
+            ],
+            "hash": "b06d02e86942acaab069f5ca71fcb53f79d7772fdc94049249d216cf60e6d3e0"
+        },
+        "arm64": {
+            "url": "https://github.com/swayam5342/plugit/releases/download/v0.3.0/plugit_0.3.0_windows_arm64.zip",
+            "bin": [
+                "plugit.exe"
+            ],
+            "hash": "3da2cf94bf894352a25bbf37ec2c5836ad3e6667d09c3b7c7de693578d90b67f"
+        }
+    },
+    "homepage": "https://plugit.swayam.li/",
+    "license": "Apache-2.0",
+    "description": "Turn any API description into a curated, safe MCP server"
+}
