@@ -1,19 +1,19 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/swayam5342/plugit/releases/download/v0.3.2/plugit_0.3.2_windows_amd64.zip",
+            "url": "https://github.com/swayam5342/plugit/releases/download/v0.3.3/plugit_0.3.3_windows_amd64.zip",
             "bin": [
                 "plugit.exe"
             ],
-            "hash": "bc390f03be67c1db82fea1f4c7ed5821f5e93a5e3bff56c3ec4e9aa3b3ab9807"
+            "hash": "72c7c06d2ed853797004960ec1ba0e54d4fb68c0c6bb48e508351822fe0355cc"
         },
         "arm64": {
-            "url": "https://github.com/swayam5342/plugit/releases/download/v0.3.2/plugit_0.3.2_windows_arm64.zip",
+            "url": "https://github.com/swayam5342/plugit/releases/download/v0.3.3/plugit_0.3.3_windows_arm64.zip",
             "bin": [
                 "plugit.exe"
             ],
-            "hash": "6cb89395d1ac7e15275f082c4222e31b20df7a7e8d1e08a2c3b3389a06fd9cf0"
+            "hash": "8407219a58182ab490bdd9f202216faa720e1955403908af2e11cee82629e822"
         }
     },
     "homepage": "https://plugit.swayam.li/",
